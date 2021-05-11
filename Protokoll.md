@@ -7,6 +7,8 @@
 }
 ```
 
+# Modes (data field content)
+
 ## MODE
 ```jsonc
 {
