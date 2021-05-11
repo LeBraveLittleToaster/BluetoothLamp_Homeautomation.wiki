@@ -10,7 +10,7 @@
 
 # Modes (data field content)
 
-## MODE
+## DATA
 ```jsonc
 {
   mode_id: int, // (0-255)
@@ -31,3 +31,7 @@
   isOn: false
 }
 ```
+
+## Modes
+
+tbd
