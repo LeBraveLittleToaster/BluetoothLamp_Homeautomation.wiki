@@ -1,6 +1,3 @@
-# Protokoll
-
-
 ## Base Protokoll:
 
 ```jsonc
