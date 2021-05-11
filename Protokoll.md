@@ -1,8 +1,18 @@
-Base Protokoll:
+# Protokoll
+
+
+## Base Protokoll:
 
 ```jsonc
 {
-  isOn: boolean,
+  type: "MODE | ON_OFF",
+  data: see below
+}
+```
+
+## MODE
+```jsonc
+{
   mode_id: int, // (0-255)
   color: {  
     h: int, // (0-255)
@@ -12,5 +22,12 @@ Base Protokoll:
   options: {
     // ...
   }
+}
+```
+
+## ON_OFF
+``` jsonc
+{
+  isOn: false
 }
 ```
