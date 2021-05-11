@@ -1,6 +1,6 @@
 Base Protokoll:
 
-```
+```json
 {
   mode_id: int (0-255),
   hue: int (0-255),
