@@ -2,6 +2,7 @@ Base Protokoll:
 
 ```jsonc
 {
+  isOn: boolean,
   mode_id: int, // (0-255)
   color: {  
     h: int, // (0-255)
