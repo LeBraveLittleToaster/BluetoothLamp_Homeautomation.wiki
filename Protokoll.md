@@ -6,7 +6,7 @@
   data: see below
 }
 ```
-<br>
+<br/>
 # Modes (data field content)
 
 ## MODE
