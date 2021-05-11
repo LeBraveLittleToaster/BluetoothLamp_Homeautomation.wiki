@@ -28,7 +28,7 @@
 ## ON_OFF
 ``` jsonc
 {
-  isOn: false
+  is_on: false
 }
 ```
 
