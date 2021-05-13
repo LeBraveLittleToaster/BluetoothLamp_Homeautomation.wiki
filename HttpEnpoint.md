@@ -12,7 +12,7 @@ URL: /mode/<string:device_uuid>/set
 ```jsonc
 {
   mode: {
-    ...see [modes.py](https://github.com/LeBraveLittleToaster/BluetoothLamp_Homeautomation/blob/master/services/mqtt_stripper/strips/db/modes.py)...
+    [Serialized Mode, see modes.py](https://github.com/LeBraveLittleToaster/BluetoothLamp_Homeautomation/blob/master/services/mqtt_stripper/strips/db/modes.py)
 }
 }
 ```
