@@ -45,7 +45,7 @@
 7 - 255. empty
 
 #### SolidColor
-Fields:
+Simple plain color from HSV color palette without additional effects
 ``` jsonc
 {
   h : int (0-255) //hue (HSV)
