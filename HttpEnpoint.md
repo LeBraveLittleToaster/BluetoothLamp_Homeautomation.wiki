@@ -13,9 +13,9 @@ URL: /mode/<string:device_uuid>/set
 
 ```jsonc
 {
-  mode: {
-    Serialized Mode
-  }
+    mode: {
+         // <Serialized Mode>
+    }
 }
 ```
 
@@ -35,10 +35,4 @@ All device related requests (adding new, modifying, deleting)
 
 ```
 
-
-# Endpoint Objects
-
-## Modes
-
-### SolidColorMode
 
