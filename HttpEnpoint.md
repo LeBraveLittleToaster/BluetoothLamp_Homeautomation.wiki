@@ -1,10 +1,10 @@
-# Modes <br/>
+# Modes
 
 All mode related requests (Set mode for device)
 
 While development, see Mode Objects here..[mode.py](https://github.com/LeBraveLittleToaster/BluetoothLamp_Homeautomation/blob/master/services/mqtt_stripper/strips/db/modes.py)
 
-### Set Device Mode
+## Set Device Mode
 
 * [Method:](#) POST
 * [Url:](#) /mode/<string:device_uuid>/set
@@ -17,20 +17,15 @@ While development, see Mode Objects here..[mode.py](https://github.com/LeBraveLi
 }
 ```
 
-## Mood
+# Mood
 
 All Mood related requests (Adding mood, assigning Manipulators, delete)
 
 tbd.
 
-## Device
+# Device
 
 All device related requests (adding new, modifying, deleting)
 
-###
-
-```jsonc
-
-```
-
+tbd.
 
