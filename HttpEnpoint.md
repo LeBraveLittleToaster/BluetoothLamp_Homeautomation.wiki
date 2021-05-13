@@ -8,8 +8,8 @@ While development, see Mode Objects here..[mode.py](https://github.com/LeBraveLi
 
 ### Set Device Mode
 
-METHOD: POST
-URL: /mode/<string:device_uuid>/set
+* **METHOD**: POST
+* **URL**: /mode/<string:device_uuid>/set
 
 ```jsonc
 {
