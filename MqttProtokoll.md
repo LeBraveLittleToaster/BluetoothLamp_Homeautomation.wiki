@@ -49,9 +49,12 @@
 Simple plain color from HSV color palette without additional effects
 ``` jsonc
 {
-  h : int (0-255) //hue (HSV)
-  s : int (0-255) //saturation(HSV)
-  v : int (0-255) //value (HSV)
-  brightness : int (0-255) //brightness
+  color: {
+    h : int (0-255) //hue (HSV)
+    s : int (0-255) //saturation(HSV)
+    v : int (0-255) //value (HSV)
+    brightness : int (0-255) //brightness
+  },
+  options: {}
 }
 ```
