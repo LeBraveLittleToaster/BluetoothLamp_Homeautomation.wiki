@@ -1,2 +1,2 @@
 See protokoll here:
-[[MQTT Protokoll|Protokoll]]
+[[MQTT Protokoll|MqttProtokoll]]
