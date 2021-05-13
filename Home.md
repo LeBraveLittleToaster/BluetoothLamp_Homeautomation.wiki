@@ -1,2 +1,3 @@
-See protokoll here:
-[[MQTT Protokoll|MqttProtokoll]]
+See protokolls here:
+[[MQTT Protokoll|MqttProtokoll]]<br/>
+[[HTTP Server Protokoll|HttpEndpoints]]
