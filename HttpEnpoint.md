@@ -1,6 +1,4 @@
-# Endpoint Paths
-
-## Modes
+# Modes <br/>
 
 All mode related requests (Set mode for device)
 
