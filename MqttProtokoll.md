@@ -34,4 +34,23 @@
 
 ## Modes
 
-tbd
+### IDs (reserved means exist but not implemented)
+0. reserved
+1. SolidColor (einfarbig)
+2. reserved
+3. reserved
+4. reserved
+5. reserved
+6. reserved
+7 - 255. empty
+
+#### SolidColor
+Fields:
+``` jsonc
+{
+  h : int (0-255) //hue (HSV)
+  s : int (0-255) //saturation(HSV)
+  v : int (0-255) //value (HSV)
+  brightness : int (0-255) //brightness
+}
+```
