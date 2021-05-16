@@ -45,7 +45,7 @@
 6. reserved
 7 - 255. empty
 
-#### SolidColor
+#### 1. SolidColor
 Simple plain color from HSV color palette without additional effects
 ``` jsonc
 {
@@ -58,7 +58,7 @@ Simple plain color from HSV color palette without additional effects
   options: {}
 }
 ```
-#### SingleColorPulse
+#### 2. SingleColorPulse
 One color that Pulse in a brightness range with a fixed color and variable speed
 ``` jsonc
 {
